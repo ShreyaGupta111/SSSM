@@ -1,0 +1,6 @@
+@SSSM_HostAddress = http://localhost:5091
+
+GET {{SSSM_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
